@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "61be9ab28a39796f8786e5c2cb4460c46cdd04f9a10497d753e8025f5944a8dd"
+            "sha256": "cfa3090d40c2ca4f7a50414d4af13a44b2fea14e809994a7a97147169ae7e79c"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -687,12 +687,12 @@
         },
         "more-itertools": {
             "hashes": [
-                "sha256:52d4362373dcf7c52546bc4af9a86ee7c4579df9a8dc268be0a2f949d376cc9b",
-                "sha256:f638ddf8a1a0d134181275fb5d58b086ead7c6a72429ad725c67503f13ba30bd"
+                "sha256:35a7377edd1dd6608dcb2cdf534ded55ea32d49448875ad042cd3f879fb1ded0",
+                "sha256:cbf08fd0af284dc69718b9b76a8e6203df624d70209ea511e4219d350c856f63"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==10.8.0"
+            "markers": "python_version >= '3.11'",
+            "version": "==11.2.1"
         },
         "multidict": {
             "hashes": [
