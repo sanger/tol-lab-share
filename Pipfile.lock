@@ -2527,12 +2527,12 @@
         },
         "types-python-dateutil": {
             "hashes": [
-                "sha256:7d2db9f860820c30e5b8152bfe78dbdf795f7d1c6176057424e8b3fdd1f581af",
-                "sha256:f802977ae08bf2260142e7ca1ab9d4403772a254409f7bbdf652229997124951"
+                "sha256:1db0012e9e63028891e36fd8a9f685dc4e8cf89353fbefcf6b1eb55538e9f7ed",
+                "sha256:c2c257d7ce04f8ede622bb2452223461ee3016872f59d2351522723073e226ff"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.9'",
-            "version": "==2.9.0.20260124"
+            "markers": "python_version >= '3.10'",
+            "version": "==2.9.0.20261122"
         },
         "typing-extensions": {
             "hashes": [
