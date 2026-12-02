@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "cfa3090d40c2ca4f7a50414d4af13a44b2fea14e809994a7a97147169ae7e79c"
+            "sha256": "a3dddddad841359fbc815bf9213aa913d60b6af3ab9d522a2246813b4c8edd62"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -396,12 +396,12 @@
         },
         "colorlog": {
             "hashes": [
-                "sha256:2d7e8348291948af66122cff006c9f8da6255d224e7cf8e37d8de2df3bad8c9c",
-                "sha256:eb4ae5cb65fe7fec7773c2306061a8e63e02efc2c72eba9d27b0fa23c94f1321"
+                "sha256:2a7924c1dadf18b22a0eb8b06d1c7b01d5341707ec1641eb6fcc4fde0c3e8e5f",
+                "sha256:30d392604e9110045a2c2aeefc27d7a017abbab63f3a8aee594eac0801df784e"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.6'",
-            "version": "==6.10.1"
+            "version": "==6.12.0"
         },
         "cramjam": {
             "hashes": [
