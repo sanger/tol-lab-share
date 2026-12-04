@@ -15,6 +15,8 @@ ROOT_PASSWORD = os.environ.get("ROOT_PASSWORD", "")
 # RedPanda details
 ###
 REDPANDA_BASE_URI = f"http://{os.environ.get('LOCALHOST', '127.0.0.1')}:8081"
+REDPANDA_USERNAME = os.environ.get("REDPANDA_USERNAME", "")
+REDPANDA_PASSWORD = os.environ.get("REDPANDA_PASSWORD", "")
 
 ###
 # Traction details
