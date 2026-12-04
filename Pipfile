@@ -31,10 +31,10 @@ more-itertools = "~=11.2"
 python-dotenv = "~=1.2"
 requests = "~=2.34"
 slackclient = "~=2.9"
-lab-share-lib = {editable = false,git = 'https://github.com/sanger/lab-share-lib.git',ref = 'v1.2.0'}
 requests-mock = "*"
 types-requests = "*"
 python-snappy = "*"
+lab-share-lib = {editable = true, ref = "Y26-311-3-redpanda-auth-support", git = "https://github.com/sanger/lab-share-lib"}
 
 [requires]
 python_version = "3.13"
