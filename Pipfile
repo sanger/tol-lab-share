@@ -34,7 +34,7 @@ slackclient = "~=2.9"
 requests-mock = "*"
 types-requests = "*"
 python-snappy = "*"
-lab-share-lib = {editable = true, ref = "Y26-311-3-redpanda-auth-support", git = "https://github.com/sanger/lab-share-lib"}
+lab-share-lib = {editable = false, ref = "v1.2.1", git = "https://github.com/sanger/lab-share-lib"}
 
 [requires]
 python_version = "3.13"
