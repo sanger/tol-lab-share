@@ -2453,12 +2453,12 @@
         },
         "sphinx-autodoc-typehints": {
             "hashes": [
-                "sha256:1635ef9e9c0363d99bdc7acaac43dfaae1d7dc5b1f93b4ee978f0545e19de121",
-                "sha256:7517f5983d75337a270e76d47bd9b65b55549af5a616895c42d31cd1d348aada"
+                "sha256:4ae2b555c6393b8893ef15e0f133dceabe1878e08343ee938b13dd22075af7cb",
+                "sha256:add1bd466f761b94e810e0ea589eecf5599bde0f3e31c54b42f178f16a44ca3a"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.12'",
-            "version": "==3.17.8"
+            "version": "==3.17.9"
         },
         "sphinx-basic-ng": {
             "hashes": [
