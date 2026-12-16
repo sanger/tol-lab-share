@@ -1742,12 +1742,12 @@
         },
         "flake8-bugbear": {
             "hashes": [
-                "sha256:bc10d62be1dc512dc7825ee34c20492425370b209e47fb09a1dedd29eba49aca",
-                "sha256:df1a764570a3047deb99c6c1309679277815ef48d7c9dada7e04973e2b327a10"
+                "sha256:753d7422f9fe591e08f1c12f47dbc92658e496ea34ae8cd12d9150e4ec00f1dc",
+                "sha256:ecd64dd720ed16ec5daa0f213fa6445a7f6a6ea53d979f040702f930db3c7519"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==26.11.22"
+            "version": "==26.12.12"
         },
         "freezegun": {
             "hashes": [
