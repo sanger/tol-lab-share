@@ -16,6 +16,8 @@ from create_labware_messages import (
 )
 
 REDPANDA_URL = os.getenv("REDPANDA_URL", "http://localhost:8081")
+REDPANDA_USERNAME = os.getenv("REDPANDA_USERNAME", "")
+REDPANDA_PASSWORD = os.getenv("REDPANDA_PASSWORD", "")
 RABBITMQ_HOST = os.getenv("RABBITMQ_HOST", "localhost")
 RABBITMQ_PORT = os.getenv("RABBITMQ_PORT", "5672")
 RABBITMQ_USERNAME = os.getenv("RABBITMQ_USERNAME", "admin")
@@ -70,7 +72,7 @@ if __name__ == "__main__":
 
     args = parser.parse_args()
 
-    registry = SchemaRegistry(REDPANDA_URL, verify=False)
+    registry = SchemaRegistry(REDPANDA_URL, username=REDPANDA_USERNAME, password=REDPANDA_PASSWORD, verify=False)
 
     rabbitmq_details = RabbitServerDetails(
         uses_ssl=False,
@@ -112,5 +114,8 @@ if __name__ == "__main__":
             )
             # send_message(tube_msg, "create-labware", encoder, registry, publisher)
             send_message(tube_msg_without_retention_instruction, "create-labware", encoder, registry, publisher)
+        elif args.message_types == "bioscan-pool-xp-to-traction":
+            pool_xp_msg = build_bioscan_pool_xp_msg(args.unique_id, 1)
+            send_message(pool_xp_msg, "bioscan-pool-xp-tube-to-traction", encoder, registry, publisher)
         else:
             print("Error in argument inputs.")

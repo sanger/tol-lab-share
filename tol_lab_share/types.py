@@ -1,5 +1,5 @@
 from types import ModuleType
-from typing import Any, Literal
+from typing import Any, Literal, Optional
 
 
 class Config(ModuleType):
@@ -22,6 +22,8 @@ class Config(ModuleType):
 
     # RedPanda
     REDPANDA_BASE_URI: str
+    REDPANDA_USERNAME: Optional[str]
+    REDPANDA_PASSWORD: Optional[str]
 
     # Traction
     TRACTION_URL: str
