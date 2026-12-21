@@ -2560,12 +2560,12 @@
         },
         "types-python-dateutil": {
             "hashes": [
-                "sha256:1db0012e9e63028891e36fd8a9f685dc4e8cf89353fbefcf6b1eb55538e9f7ed",
-                "sha256:c2c257d7ce04f8ede622bb2452223461ee3016872f59d2351522723073e226ff"
+                "sha256:248f55f1e513cef8290e89899335a951ec08a135c634843b84807bb64c486c95",
+                "sha256:43618d75843c6ef0fc49ff4456bcedec448f1ff8057bbf014faa5a39f965e5dd"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==2.9.0.20261122"
+            "version": "==2.9.0.20261217"
         },
         "typing-extensions": {
             "hashes": [
