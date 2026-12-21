@@ -382,7 +382,9 @@ class TractionReceptionMessage(MessageProperty):
         if r.status_code == codes.bad_gateway:
             self.raise_submission_error()
 
-        self._sent = r.status_code == codes.created
+        # bool(): the requests type stubs declare `codes` as Any,
+        # so mypy would otherwise see this as Any
+        self._sent = bool(r.status_code == codes.created)
         if not self._sent:
             problem = r.text
             self.error_code_traction_problem(r.status_code, problem)
